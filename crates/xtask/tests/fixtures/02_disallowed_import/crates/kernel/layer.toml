@@ -1,0 +1,7 @@
+[layer]
+name = "kernel"
+crate_name = "kernel"
+depends_on = []
+meaningful_dependency = "Fixture base substrate layer."
+introduced_capabilities = ["KernelClock", "KernelResult"]
+consumed_capabilities = []
